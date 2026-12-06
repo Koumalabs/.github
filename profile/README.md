@@ -15,8 +15,6 @@ Kouma Labs is an app lab. Each project picks a new field (developer tools, a CRM
 | Project | What it does |
 | --- | --- |
 | [**Basalith**](https://github.com/Koumalabs/basalith) | Postgres for your serverless apps, on a server you own. One command turns a blank VPS into Postgres with a pooler, TLS, backups and a web console. AGPL-3.0. [Try the console demo](https://basalith.dev/demo/) |
-| [**50 Design Styles**](https://github.com/Koumalabs/design-styles-reference) | Fifty visual styles, where they come from, and a prompt to adapt each one. [Browse them](https://design-styles.koumalabs.org) |
-
 ## Apps
 
 - [**omne**](https://omne.koumalabs.org): 90 tools that run entirely in your browser. Nothing is uploaded.
